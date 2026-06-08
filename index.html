@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Wonders — Flex Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">World Wonders</span>
+      </div>
+      <p class="tagline">A journey through iconic landmarks</p>
+    </div>
+    <div class="header-bg-text">EXPLORE</div>
+  </header>
+
+  <!-- Filter Bar (UNIQUE FEATURE) -->
+  <section class="filter-section">
+    <p class="filter-label">Filter by region</p>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">🌍 All</button>
+      <button class="filter-btn" data-filter="europe">🏰 Europe</button>
+      <button class="filter-btn" data-filter="asia">🌸 Asia</button>
+      <button class="filter-btn" data-filter="middle-east">🕌 Middle East</button>
+    </div>
+  </section>
+
+  <!-- Gallery Counter (UNIQUE FEATURE) -->
+  <div class="gallery-meta">
+    <span id="visible-count">6</span> destinations shown
+  </div>
+
+  <!-- Gallery -->
+  <main class="gallery-wrapper">
+    <div class="flex-gallery" id="gallery">
+
+      <div class="card" data-region="europe" data-name="Paris" data-desc="The City of Light — home to the Eiffel Tower, Louvre, and timeless romance." data-country="France">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Paris, France" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇫🇷</div>
+            <h3 class="card-title">Paris</h3>
+            <p class="card-sub">France · Europe</p>
+            <div class="card-tags">
+              <span class="tag">Architecture</span>
+              <span class="tag">Romance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-region="europe" data-name="Tower Bridge" data-desc="An iconic Victorian suspension bridge spanning the River Thames in London, built in 1894." data-country="United Kingdom">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80" alt="Tower Bridge, London" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇬🇧</div>
+            <h3 class="card-title">Tower Bridge</h3>
+            <p class="card-sub">United Kingdom · Europe</p>
+            <div class="card-tags">
+              <span class="tag">History</span>
+              <span class="tag">Victorian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-region="middle-east" data-name="Istanbul" data-desc="Where East meets West — a city of minarets, bazaars, and breathtaking Bosphorus views." data-country="Turkey">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80" alt="Istanbul, Turkey" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇹🇷</div>
+            <h3 class="card-title">Istanbul</h3>
+            <p class="card-sub">Turkey · Middle East</p>
+            <div class="card-tags">
+              <span class="tag">Culture</span>
+              <span class="tag">Mosques</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-region="asia" data-name="Japan" data-desc="Land of the rising sun — ancient temples meet ultra-modern cities in perfect harmony." data-country="Japan">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Japan" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇯🇵</div>
+            <h3 class="card-title">Japan</h3>
+            <p class="card-sub">Japan · Asia</p>
+            <div class="card-tags">
+              <span class="tag">Cherry Blossom</span>
+              <span class="tag">Zen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-region="europe" data-name="Tower of Pisa" data-desc="The famously tilted medieval bell tower of Pisa — a marvel of medieval engineering." data-country="Italy">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1598439610305-1dbc67e25c73?w=600&q=80" alt="Tower of Pisa, Italy" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇮🇹</div>
+            <h3 class="card-title">Tower of Pisa</h3>
+            <p class="card-sub">Italy · Europe</p>
+            <div class="card-tags">
+              <span class="tag">Medieval</span>
+              <span class="tag">Wonder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-region="asia" data-name="Taj Mahal" data-desc="An ivory-white marble mausoleum — a monument to eternal love and Mughal architectural brilliance." data-country="India">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600&q=80" alt="Taj Mahal, India" loading="lazy"/>
+            <div class="card-overlay">
+              <button class="expand-btn" aria-label="View full image">⤢ View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-flag">🇮🇳</div>
+            <h3 class="card-title">Taj Mahal</h3>
+            <p class="card-sub">India · Asia</p>
+            <div class="card-tags">
+              <span class="tag">UNESCO</span>
+              <span class="tag">Mughal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .flex-gallery -->
+  </main>
+
+  <!-- Lightbox (UNIQUE FEATURE) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lightbox-close" id="lb-close" aria-label="Close">✕</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lb-img" />
+      <div class="lightbox-info">
+        <h2 id="lb-name"></h2>
+        <p id="lb-country"></p>
+        <p id="lb-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>Built with ✦ using Flexbox CSS &nbsp;·&nbsp; World Wonders Gallery</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
